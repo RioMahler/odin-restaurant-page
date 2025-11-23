@@ -1,6 +1,6 @@
 export function Menu() {
   let container = document.querySelector("#content");
-
+  let div = document.createElement("div");
   let headline = document.createElement("h1");
   let table = document.createElement("table");
   let tableRowOne = document.createElement("tr");
@@ -26,8 +26,9 @@ export function Menu() {
   tableDataFive.innerText = "Anything";
   tableDataSix.innerText = "Free";
 
-  container.appendChild(headline);
-  container.appendChild(table);
+  container.appendChild(div);
+  div.appendChild(headline);
+  div.appendChild(table);
   table.appendChild(tableRowOne);
   table.appendChild(tableRowTwo);
   table.appendChild(tableRowThree);

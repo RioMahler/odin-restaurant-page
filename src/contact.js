@@ -2,6 +2,7 @@ export function Contact() {
   let container = document.querySelector("#content");
 
   let headline = document.createElement("h1");
+  let div = document.createElement("div");
   let form = document.createElement("form");
   let name = document.createElement("label");
   let nameField = document.createElement("input");
@@ -29,8 +30,9 @@ export function Contact() {
   messageArea.id = "message";
   messageArea.name = "message";
 
-  container.appendChild(headline);
-  container.appendChild(form);
+  container.appendChild(div);
+  div.appendChild(headline);
+  div.appendChild(form);
   form.appendChild(name);
   form.appendChild(nameField);
   form.appendChild(email);
